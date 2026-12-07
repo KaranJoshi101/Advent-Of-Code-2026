@@ -1,3 +1,7 @@
+#Question: Rearrange the sequence to find farthest distance possible
+#Solution: For each color, store the sequence of farthest color
+#           Create a frequency map of input colors
+#           Start with red and use the stored sequence to find the count of next farthest color from frequency hashmap
 from collections import Counter
 with open("Day02_2.txt","r") as file:
     inp = file.read()
