@@ -3,7 +3,7 @@
 #           Create a frequency map of input colors
 #           Start with red and use the stored sequence to find the count of next farthest color from frequency hashmap
 from collections import Counter
-with open("Day02_2.txt","r") as file:
+with open("./Day02/Day02.txt","r") as file:
     inp = file.read()
 size = len(inp)-1
 c = Counter(inp)

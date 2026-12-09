@@ -6,7 +6,7 @@
 #          If yes, that's a square.
 #          We must skip same coordinates selected.
 #          This algo counts same square 4 times, so we must divide final result by 4.
-with open("Day03_2.txt","r") as file:
+with open("./Day03/Day03.txt","r") as file:
     inp = file.read()
 
 i,j = 1,1

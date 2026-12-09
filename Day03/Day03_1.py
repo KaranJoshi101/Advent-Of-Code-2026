@@ -3,7 +3,7 @@
 #           For each pair of points in same row/array, calculate the distance between them
 #           Add that distance to pair of points and check if the new coordinates exist.
 #           If yes, that's a square.
-with open("Day03_1.txt","r") as file:
+with open("./Day03/Day03.txt","r") as file:
     inp = file.read()
 
 i,j = 0,0
